@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#149 Brand Name Generator - Beginner</title><link rel="stylesheet" href="style.css"></head><body>
+<header><svg width="54" height="54" viewBox="0 0 54 54" aria-hidden="true"><rect x="5" y="5" width="44" height="44" rx="10" fill="#f2a007"/><text x="27" y="38" text-anchor="middle" font-size="28" font-weight="900" fill="#171717">B</text></svg>
+<div><h1>#149 Brand Name Generator</h1><p>Beginner &middot; Name ideas for your next business</p></div></header>
+<main>
+<aside class="panel"><h2>Your brief</h2>
+<label>Keyword (required)</label><input id="keyword" placeholder="e.g. brew, fit, cloud" maxlength="24">
+<label>Second keyword (optional)</label><input id="keyword2" placeholder="e.g. lab, nest, wave" maxlength="24">
+<label>Industry</label><select id="industry">
+<option value="tech">Technology / SaaS</option><option value="food">Food and cafe</option><option value="fitness">Fitness</option>
+<option value="fashion">Fashion</option><option value="finance">Finance</option><option value="creative">Creative studio</option><option value="general">General</option></select>
+<label>Style</label><select id="style">
+<option value="modern">Modern (short, startup-like)</option><option value="classic">Classic (trustworthy)</option>
+<option value="playful">Playful</option><option value="premium">Premium</option></select>
+<label>How many names?</label><select id="count"><option>12</option><option>18</option><option>24</option></select>
+<p class="err" id="err" role="alert"></p>
+<button class="gen" id="generate">Generate names</button>
+<button class="gen" id="regen" style="background:#333;color:#f5f0e6">Regenerate (new set)</button>
+</aside>
+<section><h2 id="resultsTitle">Ideas</h2><div class="grid" id="results"></div>
+<h2 style="margin-top:28px">Favorites</h2><ul class="favlist" id="favs"></ul><p id="favEmpty" style="color:#b8b0a0">No favorites yet. Tap Favorite on any name.</p>
+</section></main><footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body></html>

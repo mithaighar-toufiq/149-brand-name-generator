@@ -1,0 +1,17 @@
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#171717;color:#f5f0e6}
+header{max-width:1000px;margin:auto;padding:30px 18px 8px;display:flex;gap:14px;align-items:center}
+h1{margin:0;font-size:clamp(26px,5vw,42px);letter-spacing:-.5px}header p{margin:4px 0;color:#b8b0a0}
+main{max-width:1000px;margin:auto;padding:16px 18px 30px;display:grid;grid-template-columns:320px 1fr;gap:20px}
+.panel{background:#222;border:1px solid #3a3a3a;border-radius:12px;padding:20px;height:fit-content}
+label{display:block;font-weight:700;margin:14px 0 6px;font-size:14px}input,select{width:100%;padding:12px;border-radius:8px;border:1px solid #4a4a4a;background:#111;color:#f5f0e6;font:inherit}
+button.gen{width:100%;margin-top:20px;padding:14px;border:0;border-radius:8px;background:#f2a007;color:#171717;font-weight:900;font-size:16px;cursor:pointer}
+.err{color:#ff8a7a;font-weight:700;min-height:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.name{background:#222;border:1px solid #3a3a3a;border-radius:12px;padding:18px}.name h3{margin:0 0 4px;font-size:22px;word-break:break-word}
+.name p{margin:0 0 12px;color:#b8b0a0;font-size:13px}.name .row{display:flex;gap:8px}
+.name button{flex:1;padding:9px;border-radius:7px;border:1px solid #f2a007;background:transparent;color:#f2a007;font-weight:700;cursor:pointer}
+.name button.fav{background:#f2a007;color:#171717}
+h2{margin:4px 0 14px}.favlist{list-style:none;padding:0}.favlist li{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #333}
+.favlist button{background:none;border:0;color:#ff8a7a;cursor:pointer;font-weight:700}
+footer{text-align:center;padding:22px;color:#8a8478}
+@media(max-width:760px){main{grid-template-columns:1fr}}
